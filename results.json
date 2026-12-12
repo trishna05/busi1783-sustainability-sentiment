@@ -1,0 +1,31 @@
+{
+ "categories": [
+  ""
+ ],
+ "raw_lines_read": {
+  "All_Beauty": 701528
+ },
+ "meta_lines_read": {
+  "All_Beauty": 112590
+ },
+ "claim_products_flagged": {
+  "All_Beauty": 1069
+ },
+ "eligible_reviews_pool": {
+  "All_Beauty": 154850
+ },
+ "pool_reviews": 154850,
+ "pool_products": 38994,
+ "figures": [
+  ".ipynb_checkpoints",
+  "fig1_label_shares.png",
+  "fig2_balance.png",
+  "fig3_model_comparison.png",
+  "fig4_confusion.png",
+  "fig5_rq1_effects.png",
+  "fig6_aspects.png",
+  "fig7_logodds.png",
+  "fig8_topics.png",
+  "fig9_negative_by_year.png"
+ ]
+}

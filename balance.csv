@@ -1,0 +1,7 @@
+covariate,smd_before,smd_after
+Product popularity (log10 rating count),0.425,0.021
+Price not listed,-0.34,-0.014
+Title length (words),0.321,0.357
+Review year,0.196,0.055
+Verified purchase,-0.035,-0.017
+Review length (log words),0.164,0.106

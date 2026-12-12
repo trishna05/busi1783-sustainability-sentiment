@@ -1,0 +1,8 @@
+,accuracy,macro_precision,macro_recall,macro_f1,ci_lo,ci_hi
+Majority-class baseline,0.7327,0.2442,0.3333,0.2819,0.2759,0.2878
+Logistic regression,0.845,0.6809,0.7017,0.6902,0.6653,0.7156
+Linear SVM,0.863,0.7083,0.6556,0.6752,0.6462,0.7038
+Multinomial naive Bayes,0.8565,0.7391,0.5792,0.5979,0.5723,0.6221
+Random forest,0.8406,0.6688,0.6221,0.6366,0.6041,0.6663
+"VADER (lexicon, untrained)",0.7919,0.5551,0.501,0.5177,0.4981,0.5381
+"TextBlob (lexicon, untrained)",0.7836,0.5906,0.5019,0.5265,0.5021,0.5494
